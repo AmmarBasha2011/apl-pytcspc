@@ -1,20 +1,20 @@
 {
-  "name": "pytcspc",
-  "package": "pytcspc",
-  "version": "1.0.0",
-  "title": "مكتبة pytcspc — مكتبة pytcspc للغة APL للغة APL",
-  "description": "مكتبة pytcspc للغة APL. كلمات عربية للغة APL تلف حزمة pytcspc.",
-  "entry": "pytcspc_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytcspc"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytcspc"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytcspc"
+ "name": "pytcspc",
+ "package": "pytcspc",
+ "version": "1.0.0",
+ "title": "مكتبة pytcspc للغة APL",
+ "description": "مكتبة pytcspc للغة APL. كلمات عربية للغة APL تلف حزمة pytcspc.",
+ "entry": "pytcspc_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytcspc"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytcspc"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytcspc"
 }
