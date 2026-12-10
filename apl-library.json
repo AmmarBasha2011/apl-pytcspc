@@ -3,7 +3,7 @@
  "package": "pytcspc",
  "version": "1.0.0",
  "title": "مكتبة pytcspc للغة APL",
- "description": "مكتبة pytcspc للغة APL. كلمات عربية للغة APL تلف حزمة pytcspc.",
+ "description": "تحليل عدّ الفوتونات الزمني بأسماء عربية: الانحلال والفلورية والدفعات.",
  "entry": "pytcspc_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
